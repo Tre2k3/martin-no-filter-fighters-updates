@@ -1,15 +1,15 @@
-version: 20.2.0
+version: 20.2.1
 files:
-  - url: https://github.com/Tre2k3/martin-no-filter-fighters-updates/releases/download/v20.2.0/Martin.No.Filter.Fighters.Setup.20.2.0.exe
-    sha512: YSbUMbFC4XojdsOcIYA2a/N0/MvuUOjeBnbC9dscvJgO5bs+Oczuc3+QR3TN6BIjBhf1r9do64zFL3XNsaqDEw==
-    size: 385324040
-path: https://github.com/Tre2k3/martin-no-filter-fighters-updates/releases/download/v20.2.0/Martin.No.Filter.Fighters.Setup.20.2.0.exe
-sha512: YSbUMbFC4XojdsOcIYA2a/N0/MvuUOjeBnbC9dscvJgO5bs+Oczuc3+QR3TN6BIjBhf1r9do64zFL3XNsaqDEw==
-releaseDate: '2026-12-26T09:30:39.321Z'
+  - url: https://github.com/Tre2k3/martin-no-filter-fighters-updates/releases/download/v20.2.1/Martin.No.Filter.Fighters.Setup.20.2.1.exe
+    sha512: B9nl9Ag4p5pStLhsSOYerKo4XjPn1AXErqlneVRKTr0SU5wC8sCDs5IovGu9FT9cJ+SFy/LxH8FHlsy4DHnnWA==
+    size: 385325258
+path: https://github.com/Tre2k3/martin-no-filter-fighters-updates/releases/download/v20.2.1/Martin.No.Filter.Fighters.Setup.20.2.1.exe
+sha512: B9nl9Ag4p5pStLhsSOYerKo4XjPn1AXErqlneVRKTr0SU5wC8sCDs5IovGu9FT9cJ+SFy/LxH8FHlsy4DHnnWA==
+releaseDate: '2026-12-26T11:33:05.882Z'
 releaseNotes: |-
-  v20.2.0: Home Turf
-  - Four new home stages, each with its own song: Elroy's Garage, Love Tabernacle, L.A. Payphone and The Hitman's Gym
-  - Two boxers spar in the ring, the choir sings and claps, and people walk, bike and skate past the payphone
-  - Big hits shake up the room: stained glass cracks, the tool cart rolls, the lights jump
-  - Arcade meets those fighters at their own place, some story scenes moved there, and all four songs are in the Music Lounge
-  For online play, both players need 20.2.0.
+  v20.2.1: Take Your Time
+  - Fights last longer: hits take less health, and very long combos no longer empty the whole bar
+  - Arcade is now 14 battles of two people each, in a new random order every run, and it gets harder evenly to the end
+  - The newer fighters speak right on time, starting with Rev's "Can I get an amen?"
+  - Lines meant for one person are only said to that person
+  For online play, both players need 20.2.1.
