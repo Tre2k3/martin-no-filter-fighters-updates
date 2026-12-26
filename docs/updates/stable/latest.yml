@@ -1,17 +1,17 @@
-version: 20.1.0
+version: 20.1.1
 files:
-  - url: https://github.com/Tre2k3/martin-no-filter-fighters-updates/releases/download/v20.1.0/Martin.No.Filter.Fighters.Setup.20.1.0.exe
-    sha512: Lb2W5eDg7fPsMbmIenX4IyLHBV/lSli/lloNLpnuMoCq+3vCOZHYq5PNQ97dOe7J7iZyBaajXTUPdHzswqXNCA==
-    size: 366581163
-path: https://github.com/Tre2k3/martin-no-filter-fighters-updates/releases/download/v20.1.0/Martin.No.Filter.Fighters.Setup.20.1.0.exe
-sha512: Lb2W5eDg7fPsMbmIenX4IyLHBV/lSli/lloNLpnuMoCq+3vCOZHYq5PNQ97dOe7J7iZyBaajXTUPdHzswqXNCA==
-releaseDate: '2026-12-25T23:52:13.774Z'
+  - url: https://github.com/Tre2k3/martin-no-filter-fighters-updates/releases/download/v20.1.1/Martin.No.Filter.Fighters.Setup.20.1.1.exe
+    sha512: tGzARwP83Jrd1g/aKZEaaIOC3XVfiE0VyRF5od2/IIWAbdXv9ikfNEQAVbafX0+PImKnaGxjne4g6JdZM89YNA==
+    size: 366581858
+path: https://github.com/Tre2k3/martin-no-filter-fighters-updates/releases/download/v20.1.1/Martin.No.Filter.Fighters.Setup.20.1.1.exe
+sha512: tGzARwP83Jrd1g/aKZEaaIOC3XVfiE0VyRF5od2/IIWAbdXv9ikfNEQAVbafX0+PImKnaGxjne4g6JdZM89YNA==
+releaseDate: '2026-12-26T00:17:51.732Z'
 releaseNotes: |-
-  v20.1.0: Everybody Talks
-  - Every fighter with a recording now speaks in the walk-in, against anybody
+  v20.1.1: Everybody Talks (except Snookie)
+  - Snookie never says a word on the show, so he does not here either. He stares, and Pam does the talking in his story
+  From 20.1.0:
+  - Every fighter with a recording speaks in the walk-in, against anybody
   - Brother Claus, Nipsey, Elroy and the other newer fighters have their voices back in the browser version
-  - Otis and eleven other older fighters are no longer silent against the newer ones
   - The speech bubble shows what they really say, and the lines change from round to round
-  - Pam, Kenji and Hollywood MJ have their missing taunt and win lines
   - Hold any attack to skip the walk-ins
-  For online play, both players need 20.1.0.
+  For online play, both players need 20.1.1.
