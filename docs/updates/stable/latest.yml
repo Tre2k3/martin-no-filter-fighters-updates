@@ -1,19 +1,17 @@
-version: 20.0.1
+version: 20.1.0
 files:
-  - url: https://github.com/Tre2k3/martin-no-filter-fighters-updates/releases/download/v20.0.1/Martin.No.Filter.Fighters.Setup.20.0.1.exe
-    sha512: sYkPZNJwIYrNqkTXdDAfCp3c/1Wprir54TuULjbm6ibSVBLKy0ubHy06vlOzEtsD7M6WziOBxHeCESjpOcoBPw==
-    size: 366577765
-path: https://github.com/Tre2k3/martin-no-filter-fighters-updates/releases/download/v20.0.1/Martin.No.Filter.Fighters.Setup.20.0.1.exe
-sha512: sYkPZNJwIYrNqkTXdDAfCp3c/1Wprir54TuULjbm6ibSVBLKy0ubHy06vlOzEtsD7M6WziOBxHeCESjpOcoBPw==
-releaseDate: '2026-12-25T16:15:36.592Z'
+  - url: https://github.com/Tre2k3/martin-no-filter-fighters-updates/releases/download/v20.1.0/Martin.No.Filter.Fighters.Setup.20.1.0.exe
+    sha512: Lb2W5eDg7fPsMbmIenX4IyLHBV/lSli/lloNLpnuMoCq+3vCOZHYq5PNQ97dOe7J7iZyBaajXTUPdHzswqXNCA==
+    size: 366581163
+path: https://github.com/Tre2k3/martin-no-filter-fighters-updates/releases/download/v20.1.0/Martin.No.Filter.Fighters.Setup.20.1.0.exe
+sha512: Lb2W5eDg7fPsMbmIenX4IyLHBV/lSli/lloNLpnuMoCq+3vCOZHYq5PNQ97dOe7J7iZyBaajXTUPdHzswqXNCA==
+releaseDate: '2026-12-25T23:52:13.774Z'
 releaseNotes: |-
-  v20.0.1: The Whole Building
-  New since 15.9.80:
-  - New fighters, including Nipsey and Brother Claus, with their own moves and voices
-  - New Christmas stage
-  - Combos, Combo Trials and breakers
-  - Fighting styles, finishers and team supers
-  - Episodes, instant replay and one-button clips
-  - Instant replay only plays after a match somebody played
-  - Brother Claus is taller, just under Tommy
-  For online play, both players need 20.0.1.
+  v20.1.0: Everybody Talks
+  - Every fighter with a recording now speaks in the walk-in, against anybody
+  - Brother Claus, Nipsey, Elroy and the other newer fighters have their voices back in the browser version
+  - Otis and eleven other older fighters are no longer silent against the newer ones
+  - The speech bubble shows what they really say, and the lines change from round to round
+  - Pam, Kenji and Hollywood MJ have their missing taunt and win lines
+  - Hold any attack to skip the walk-ins
+  For online play, both players need 20.1.0.
